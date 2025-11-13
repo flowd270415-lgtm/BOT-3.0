@@ -1,0 +1,81 @@
+2025-11-12 12:50:55,686 - INFO - Bybit client inicializado
+2025-11-12 12:50:58,094 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-11-12 12:51:00,247 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-11-12 12:51:13,153 - INFO - Phone migrated to 1
+2025-11-12 12:51:13,340 - INFO - Reconnecting to new data center 1
+2025-11-12 12:51:13,661 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-11-12 12:51:13,661 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-11-12 12:51:13,662 - INFO - Connecting to 149.154.175.56:443/TcpFull...
+2025-11-12 12:51:15,034 - INFO - Connection to 149.154.175.56:443/TcpFull complete!
+2025-11-12 12:51:25,264 - INFO - Telethon iniciado - conectado a Telegram
+2025-11-12 12:54:53,676 - INFO - Bybit client inicializado
+2025-11-12 12:54:53,691 - INFO - Connecting to 149.154.175.56:443/TcpFull...
+2025-11-12 12:54:53,744 - INFO - Connection to 149.154.175.56:443/TcpFull complete!
+2025-11-12 12:54:54,233 - INFO - Telethon iniciado - conectado a Telegram
+2025-11-12 12:58:14,839 - INFO - Bybit client inicializado
+2025-11-12 12:58:14,862 - INFO - Connecting to 149.154.175.56:443/TcpFull...
+2025-11-12 12:58:14,915 - INFO - Connection to 149.154.175.56:443/TcpFull complete!
+2025-11-12 12:58:15,401 - INFO - Telethon iniciado - conectado a Telegram
+2025-11-12 12:58:15,911 - INFO - Saldo USDT: $0.07
+2025-11-12 12:59:44,280 - INFO - Mensaje recibido (chat -1001440020103) id=3459919 sender=5428547814
+2025-11-12 13:00:15,733 - INFO - Mensaje recibido (chat -1001440020103) id=3459921 sender=5428547814
+2025-11-12 13:00:15,734 - INFO - Mensaje recibido (chat -1001440020103) id=3459922 sender=1015268262
+2025-11-12 13:00:39,959 - INFO - Mensaje recibido (chat -1001440020103) id=3459923 sender=5428547814
+2025-11-12 13:01:17,621 - INFO - Mensaje recibido (chat -1001440020103) id=3459925 sender=5428547814
+2025-11-12 13:01:35,237 - INFO - Mensaje recibido (chat -1001440020103) id=3459929 sender=1015268262
+2025-11-12 13:03:16,278 - INFO - Mensaje recibido (chat -1001440020103) id=3459932 sender=5428547814
+2025-11-12 13:04:16,448 - INFO - Mensaje recibido (chat -1001440020103) id=3459934 sender=5428547814
+2025-11-12 13:04:16,453 - INFO - Mensaje recibido (chat -1001440020103) id=3459935 sender=5428547814
+2025-11-12 13:04:16,454 - INFO - Mensaje recibido (chat -1001440020103) id=3459936 sender=1015268262
+2025-11-12 13:05:16,607 - INFO - Mensaje recibido (chat -1001440020103) id=3459938 sender=5428547814
+2025-11-12 13:06:13,206 - INFO - Mensaje recibido (chat -1001440020103) id=3459940 sender=1015268262
+2025-11-12 13:08:04,352 - INFO - Mensaje recibido (chat -1001440020103) id=3459942 sender=5428547814
+2025-11-12 13:08:04,357 - INFO - Mensaje recibido (chat -1001440020103) id=3459943 sender=5428547814
+2025-11-12 13:08:04,358 - INFO - Mensaje recibido (chat -1001440020103) id=3459944 sender=5428547814
+2025-11-12 13:08:28,723 - INFO - Bybit client inicializado
+2025-11-12 13:08:28,738 - INFO - Connecting to 149.154.175.56:443/TcpFull...
+2025-11-12 13:08:28,792 - INFO - Connection to 149.154.175.56:443/TcpFull complete!
+2025-11-12 13:08:29,281 - INFO - Telethon iniciado - conectado a Telegram
+2025-11-12 13:08:29,754 - INFO - Saldo USDT: 0.07
+2025-11-12 13:08:31,287 - ERROR - Error enviando notificación por BOT: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8368201187:AAEXQN71R1PHeJYd3kX6V0LqAa9yKkdNclM/sendMessage
+2025-11-12 13:20:15,850 - INFO - Bybit no configurado. Modo lectura/simulación.
+2025-11-12 13:20:15,874 - INFO - Connecting to 149.154.175.56:443/TcpFull...
+2025-11-12 13:20:15,924 - INFO - Connection to 149.154.175.56:443/TcpFull complete!
+2025-11-12 13:20:16,379 - INFO - Telethon iniciado - conectado a Telegram
+2025-11-12 13:24:11,991 - INFO - Bybit client inicializado
+2025-11-12 13:24:12,014 - INFO - Connecting to 149.154.175.56:443/TcpFull...
+2025-11-12 13:24:12,067 - INFO - Connection to 149.154.175.56:443/TcpFull complete!
+2025-11-12 13:24:12,614 - INFO - Telethon iniciado - conectado a Telegram
+2025-11-12 13:24:13,631 - INFO - Saldo USDT: 0.07
+2025-11-12 13:25:12,456 - INFO - Símbolo excluido: BTCUSDT
+2025-11-12 13:27:30,401 - INFO - Bybit client inicializado
+2025-11-12 13:27:30,417 - INFO - Connecting to 149.154.175.56:443/TcpFull...
+2025-11-12 13:27:30,464 - INFO - Connection to 149.154.175.56:443/TcpFull complete!
+2025-11-12 13:27:30,892 - INFO - Telethon iniciado - conectado a Telegram
+2025-11-12 13:27:31,334 - INFO - Saldo USDT: 0.07
+2025-11-12 13:35:52,154 - INFO - Bybit client inicializado (real mode)
+2025-11-12 13:35:52,168 - INFO - Connecting to 149.154.175.56:443/TcpFull...
+2025-11-12 13:35:52,219 - INFO - Connection to 149.154.175.56:443/TcpFull complete!
+2025-11-12 13:35:52,657 - INFO - Telethon iniciado - conectado a Telegram
+2025-11-12 13:35:53,113 - INFO - Saldo USDT: 0.07
+2025-11-12 13:52:14,599 - INFO - Bybit client inicializado (real/testnet=False)
+2025-11-12 13:52:14,616 - INFO - Connecting to 149.154.175.56:443/TcpFull...
+2025-11-12 13:52:21,721 - INFO - Connection to 149.154.175.56:443/TcpFull complete!
+2025-11-12 13:52:22,796 - INFO - Telethon iniciado - conectado a Telegram
+2025-11-12 13:52:23,269 - INFO - Saldo USDT: 0.07
+2025-11-12 14:05:52,331 - ERROR - Error crítico en main: 'NoneType' object is not callable
+2025-11-12 14:09:18,253 - INFO - Bybit client inicializado (testnet=False)
+2025-11-12 14:09:18,269 - INFO - Connecting to 149.154.175.56:443/TcpFull...
+2025-11-12 14:09:18,322 - INFO - Connection to 149.154.175.56:443/TcpFull complete!
+2025-11-12 14:09:18,796 - INFO - Telethon iniciado - conectado a Telegram
+2025-11-12 14:09:19,175 - INFO - Saldo USDT: 0.07
+2025-11-12 14:10:46,753 - INFO - Bybit client inicializado (testnet=False)
+2025-11-12 14:10:46,768 - INFO - Connecting to 149.154.175.56:443/TcpFull...
+2025-11-12 14:10:46,822 - INFO - Connection to 149.154.175.56:443/TcpFull complete!
+2025-11-12 14:10:47,337 - INFO - Telethon iniciado - conectado a Telegram
+2025-11-12 14:10:47,709 - INFO - Saldo USDT: 0.07
+2025-11-12 14:11:33,507 - INFO - Bybit client inicializado (testnet=False)
+2025-11-12 14:11:33,530 - INFO - Connecting to 149.154.175.56:443/TcpFull...
+2025-11-12 14:11:33,587 - INFO - Connection to 149.154.175.56:443/TcpFull complete!
+2025-11-12 14:11:34,098 - INFO - Telethon iniciado - conectado a Telegram
+2025-11-12 14:11:34,469 - INFO - Saldo USDT: 0.07
